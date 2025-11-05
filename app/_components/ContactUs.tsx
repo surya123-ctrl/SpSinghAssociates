@@ -87,16 +87,17 @@ const ContactUs = () => {
       title: "Visit Us",
       details: [
         "S.P. Singh & Associates",
-        "123 Legal Avenue, Civil Lines",
-        "Lucknow, Uttar Pradesh 226001",
+        "Chamber No. 76, Collectorate Campus, Kesarbagh",
+        "Lucknow, Uttar Pradesh, 226001",
       ],
     },
     {
       icon: Phone,
       title: "Call Us",
       details: [
-        "+91 522 123 4567",
-        "+91 98765 43210",
+        "+91 94536 43985",
+        "+91 98391 00754",
+        "+91 70819 43985",
         "Mon - Sat: 9:00 AM - 6:00 PM",
       ],
     },
@@ -104,8 +105,7 @@ const ContactUs = () => {
       icon: Mail,
       title: "Email Us",
       details: [
-        "info@spsinghassociates.com",
-        "contact@spsinghassociates.com",
+        "spsinghassociates0006@gmail.com",
         "We reply within 24 hours",
       ],
     },
@@ -388,7 +388,7 @@ const ContactUs = () => {
                 href="tel:+919876543210"
                 className="text-3xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400 hover:brightness-125 transition duration-300"
               >
-                +91 98765 43210
+                +91 94536 43985
               </a>
               <p className="text-neutral-500 text-sm mt-2">
                 Available <strong className="text-neutral-400">24/7</strong> for urgent matters

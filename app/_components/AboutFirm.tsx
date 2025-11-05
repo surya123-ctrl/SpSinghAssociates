@@ -17,11 +17,12 @@ import {
   Mail,
   Phone,
 } from "lucide-react";
+import Link from "next/link";
 
 const AboutOurFirm = () => {
   const timelineData = [
     {
-      title: "2009",
+      title: "2005",
       content: (
         <div>
           <h3 className="text-neutral-200 text-xl md:text-2xl font-bold mb-4">
@@ -140,7 +141,7 @@ const AboutOurFirm = () => {
       name: "Shashendra Pratap Singh",
       designation: "Advocate, Senior Executive, LBA",
       expertise: "Civil Law, Criminal Defense, Property Disputes",
-      experience: "20+ Years",
+      experience: "23+ Years",
       description:
         "With over 22 years of experience in civil and criminal law, I am committed to providing exceptional legal representation. My approach combines thorough legal knowledge with compassionate client service.",
       image: "/Shashendra.jpg",
@@ -148,8 +149,8 @@ const AboutOurFirm = () => {
     {
       name: "Mohd. Hidayat Ullah Ansari",
       designation: "Advocate",
-      expertise: "Family Law, Matrimonial Matters, Child Custody",
-      experience: "20+ Years",
+      expertise: "Civil, Revenue & Service etc.",
+      experience: "23+ Years",
       description:
         "Specializing in family law and matrimonial matters, I ensure that every client receives personalized attention and strategic legal solutions tailored to their unique situation.",
       image:
@@ -205,13 +206,22 @@ const AboutOurFirm = () => {
             </h1>
           </div>
           <TextGenerateEffect
-            words="Building Trust Through Legal Excellence Since 2009"
+            words="Building Trust Through Legal Excellence Since 2005"
             className="text-2xl md:text-3xl font-semibold text-transparent bg-clip-text bg-gradient-to-b from-neutral-50 to-neutral-400"
           />
-          <p className="text-lg md:text-xl text-neutral-400 max-w-3xl mx-auto mt-6">
-            S.P. Singh & Associates is a premier law firm dedicated to providing
-            exceptional legal services with integrity, expertise, and unwavering
-            commitment to our clients' success.
+          <p className="text-lg md:text-xl text-neutral-400 max-w-6xl mx-auto mt-6">
+            Welcome to <b>S.P. Singh & Associates</b>, a distinguished and
+            forward-thinking firm committed to providing exceptional
+            professional services. Established in <b>2005</b> by{" "}
+            <b>Mr. Shashendra Pratap Singh</b> we have built a reputation for
+            integrity, deep expertise, client-centric solutions and delivering
+            measurable value to our clients. Our mission is simple with our
+            clients to navigate complex challenges and achieve their strategic
+            goals. We believe in providing personalized, high-quality, and
+            results-driven service that goes beyond conventional expectations.{" "}
+            <b>S.P. Singh & Associates</b> is a premier law firm dedicated to
+            providing exceptional legal services with integrity, expertise, and
+            unwavering commitment to our clients' success.
           </p>
         </div>
 
@@ -273,43 +283,32 @@ const AboutOurFirm = () => {
                     className="h-60 w-full object-cover rounded-xl group-hover/card:shadow-xl"
                   />
                 </CardItem>
-                <CardItem
-                  translateZ="60"
-                  className="text-2xl font-bold text-neutral-200 mt-4"
-                >
+                <CardItem translateZ="60" className="text-2xl font-bold mt-4">
                   {member.name}
                 </CardItem>
                 <CardItem
                   as="p"
                   translateZ="50"
-                  className="text-blue-400 text-sm font-semibold mt-1"
+                  className="text-blue-400 font-semibold mt-1"
                 >
                   {member.designation}
                 </CardItem>
-                <CardItem
-                  as="p"
-                  translateZ="40"
-                  className="text-neutral-500 text-sm mt-2"
-                >
-                  <span className="font-semibold text-neutral-400">
-                    Expertise:
-                  </span>{" "}
+                <CardItem as="p" translateZ="40" className="mt-2">
+                  <span className="font-semibold">Expertise:</span>{" "}
                   {member.expertise}
                 </CardItem>
                 <CardItem
                   as="p"
                   translateZ="40"
-                  className="text-neutral-500 text-sm mt-1"
+                  className="text-neutral-500 mt-1"
                 >
-                  <span className="font-semibold text-neutral-400">
-                    Experience:
-                  </span>{" "}
+                  <span className="font-semibold">Experience:</span>{" "}
                   {member.experience}
                 </CardItem>
                 <CardItem
                   as="p"
                   translateZ="40"
-                  className="text-neutral-400 text-sm mt-3 leading-relaxed"
+                  className="mt-3 leading-relaxed"
                 >
                   {member.description}
                 </CardItem>
@@ -324,7 +323,7 @@ const AboutOurFirm = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="text-center p-8 rounded-2xl bg-neutral-900/50 border border-neutral-800">
             <div className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400 mb-2">
-              15+
+              20+
             </div>
             <p className="text-neutral-400 text-lg">Years of Excellence</p>
           </div>
@@ -362,9 +361,12 @@ const AboutOurFirm = () => {
                 cares about your legal needs and is committed to achieving the
                 best possible outcomes.
               </p>
-              <button className="px-10 py-4 rounded-full bg-gradient-to-r from-blue-500 to-purple-500 text-white text-lg font-semibold hover:brightness-110 transition-all duration-200 shadow-lg hover:shadow-blue-500/50">
+              <Link
+                href="#contact"
+                className="px-10 py-4 rounded-full bg-gradient-to-r from-blue-500 to-purple-500 text-white text-lg font-semibold hover:brightness-110 transition-all duration-200 shadow-lg hover:shadow-blue-500/50"
+              >
                 Schedule a Consultation
-              </button>
+              </Link>
             </div>
           </div>
         </div>
