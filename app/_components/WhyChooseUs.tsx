@@ -159,7 +159,7 @@ const WhyChooseUs = () => {
                   translateZ="50"
                   className="text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400 text-center w-full"
                 >
-                  15+
+                  20+
                 </CardItem>
                 <CardItem
                   as="p"
