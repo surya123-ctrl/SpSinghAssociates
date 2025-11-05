@@ -154,7 +154,7 @@ const AboutOurFirm = () => {
       description:
         "Specializing in family law and matrimonial matters, I ensure that every client receives personalized attention and strategic legal solutions tailored to their unique situation.",
       image:
-        "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop",
+        "/Hidayat.jpeg",
     },
     {
       name: "Arya Pratap Singh",
